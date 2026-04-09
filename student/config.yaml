@@ -1,0 +1,48 @@
+# Student Model Fine-Tuning Configuration
+
+# Model Settings
+model:
+  name: "Qwen/Qwen2.5-7B-Instruct"
+  use_lora: true
+  lora_r: 64
+  lora_alpha: 128
+  lora_dropout: 0.05
+  target_modules:
+    - "q_proj"
+    - "k_proj"
+    - "v_proj"
+    - "o_proj"
+    - "gate_proj"
+    - "up_proj"
+    - "down_proj"
+
+# Data Settings
+data:
+  dataset_path: "data/dataset/training_dataset.jsonl"
+  max_seq_length: 8192
+  preprocessing_num_workers: 4
+
+# Training Settings
+training:
+  output_dir: "./results/student-model"
+  learning_rate: 2.0e-5
+  per_device_train_batch_size: 2
+  per_device_eval_batch_size: 2
+  gradient_accumulation_steps: 16
+  num_train_epochs: 3
+  warmup_steps: 100
+  weight_decay: 0.01
+  logging_steps: 10
+  save_steps: 100
+  eval_steps: 50
+  fp16: true
+  bf16: false
+  gradient_checkpointing: true
+
+# Hardware Settings
+hardware:
+  # Adjust based on your GPU
+  # RTX 3090/4090 (24GB): batch_size=2, gradient_accumulation=16
+  # RTX 3080/4080 (16GB): batch_size=1, gradient_accumulation=32
+  # Single GPU: use auto device_map
+  num_gpus: 1

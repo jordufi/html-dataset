@@ -1,0 +1,2165 @@
+[
+  {
+    "prompt": "Create a news portal for news and media.\n\n**Design Style:** elegant dark mode\n- Color palette: black, gold, dark gray\n- Key characteristic: premium dark aesthetic\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** millennials and Gen Z\n- Tone: modern, authentic\n\n**Required components:**\n- search bar (simple)\n- FAQ accordion\n- image gallery\n- pricing tables (3 tiers)\n\n\n**Specific requirement:** Smooth CSS transitions and animations\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "news portal",
+      "context": "news and media",
+      "style": "elegant dark mode",
+      "style_colors": "black, gold, dark gray",
+      "style_trait": "premium dark aesthetic",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "millennials and Gen Z",
+      "audience_tone": "modern, authentic",
+      "components": [
+        "search bar",
+        "FAQ accordion",
+        "image gallery",
+        "pricing tables"
+      ],
+      "requirement": "Smooth CSS transitions and animations",
+      "difficulty": "advanced"
+    }
+  },
+  {
+    "prompt": "Create a accessories shop for small products.\n\n**Design Style:** food appetizing\n- Color palette: warm tones\n- Key characteristic: stimulates appetite\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** nonprofits\n- Tone: inspiring, transparent\n\n**Required components:**\n- responsive navbar\n- clients logos (grid)\n- video section\n- blog post grid (list view)\n- shopping cart (mini cart)\n\n\n**Specific requirement:** Dark mode toggle functionality\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "accessories shop",
+      "context": "small products",
+      "style": "food appetizing",
+      "style_colors": "warm tones",
+      "style_trait": "stimulates appetite",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "nonprofits",
+      "audience_tone": "inspiring, transparent",
+      "components": [
+        "responsive navbar",
+        "clients logos",
+        "video section",
+        "blog post grid",
+        "shopping cart"
+      ],
+      "requirement": "Dark mode toggle functionality",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a mobile app landing page for iOS/Android application.\n\n**Design Style:** industrial\n- Color palette: concrete, metal, dark\n- Key characteristic: raw industrial feel\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** B2C companies\n- Tone: friendly, persuasive\n\n**Required components:**\n- content sidebar (right sidebar)\n- newsletter signup (inline)\n- testimonials section (grid layout)\n- comprehensive footer (minimal)\n- search bar\n\n\n**Specific requirement:** SEO optimized with proper meta tags\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "mobile app landing page",
+      "context": "iOS/Android application",
+      "style": "industrial",
+      "style_colors": "concrete, metal, dark",
+      "style_trait": "raw industrial feel",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "B2C companies",
+      "audience_tone": "friendly, persuasive",
+      "components": [
+        "content sidebar",
+        "newsletter signup",
+        "testimonials section",
+        "comprehensive footer",
+        "search bar"
+      ],
+      "requirement": "SEO optimized with proper meta tags",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a subscription box site for monthly subscription.\n\n**Design Style:** retro vintage\n- Color palette: sepia, desaturated\n- Key characteristic: nostalgic aesthetic\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** healthcare providers\n- Tone: trustworthy, empathetic\n\n**Required components:**\n- booking form\n- clients logos (infinite marquee)\n- social media links (animated)\n- related posts (carousel)\n\n\n**Specific requirement:** Fade-in and slide-in entrance animations\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "subscription box site",
+      "context": "monthly subscription",
+      "style": "retro vintage",
+      "style_colors": "sepia, desaturated",
+      "style_trait": "nostalgic aesthetic",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "healthcare providers",
+      "audience_tone": "trustworthy, empathetic",
+      "components": [
+        "booking form",
+        "clients logos",
+        "social media links",
+        "related posts"
+      ],
+      "requirement": "Fade-in and slide-in entrance animations",
+      "difficulty": "beginner"
+    }
+  },
+  {
+    "prompt": "Create a mobile app landing page for iOS/Android application.\n\n**Design Style:** eco-friendly\n- Color palette: greens, earth tones\n- Key characteristic: natural and sustainable\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** marketing agencies\n- Tone: creative, impactful\n\n**Required components:**\n- product reviews (with photos)\n- login registration (social login)\n- language selector\n- author bio section (with social links)\n\n\n**Specific requirement:** SEO optimized with proper meta tags\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "mobile app landing page",
+      "context": "iOS/Android application",
+      "style": "eco-friendly",
+      "style_colors": "greens, earth tones",
+      "style_trait": "natural and sustainable",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "marketing agencies",
+      "audience_tone": "creative, impactful",
+      "components": [
+        "product reviews",
+        "login registration",
+        "language selector",
+        "author bio section"
+      ],
+      "requirement": "SEO optimized with proper meta tags",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a pet products store for pet industry.\n\n**Design Style:** food appetizing\n- Color palette: warm tones\n- Key characteristic: stimulates appetite\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** B2B companies\n- Tone: professional, results-driven\n\n**Required components:**\n- language selector\n- pricing tables\n- features grid (alternating layout)\n- team section\n\n\n**Specific requirement:** Performance optimized (lazy loading, image optimization)\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "pet products store",
+      "context": "pet industry",
+      "style": "food appetizing",
+      "style_colors": "warm tones",
+      "style_trait": "stimulates appetite",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "B2B companies",
+      "audience_tone": "professional, results-driven",
+      "components": [
+        "language selector",
+        "pricing tables",
+        "features grid",
+        "team section"
+      ],
+      "requirement": "Performance optimized (lazy loading, image optimization)",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a music artist website for music industry.\n\n**Design Style:** industrial\n- Color palette: concrete, metal, dark\n- Key characteristic: raw industrial feel\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** educational institutions\n- Tone: informative, accessible\n\n**Required components:**\n- team section\n- shopping cart (dedicated page)\n- blog post grid\n\n\n**Specific requirement:** Optimized for Core Web Vitals\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "music artist website",
+      "context": "music industry",
+      "style": "industrial",
+      "style_colors": "concrete, metal, dark",
+      "style_trait": "raw industrial feel",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "educational institutions",
+      "audience_tone": "informative, accessible",
+      "components": [
+        "team section",
+        "shopping cart",
+        "blog post grid"
+      ],
+      "requirement": "Optimized for Core Web Vitals",
+      "difficulty": "advanced"
+    }
+  },
+  {
+    "prompt": "Create a electronics store for tech products.\n\n**Design Style:** brutalist\n- Color palette: high contrast\n- Key characteristic: large typography, raw design\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** budget-conscious users\n- Tone: value-focused, friendly\n\n**Required components:**\n- newsletter signup (modal popup)\n- stats section\n- content sidebar (left sidebar)\n- clients logos\n- responsive navbar\n\n\n**Specific requirement:** Fade-in and slide-in entrance animations\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "electronics store",
+      "context": "tech products",
+      "style": "brutalist",
+      "style_colors": "high contrast",
+      "style_trait": "large typography, raw design",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "budget-conscious users",
+      "audience_tone": "value-focused, friendly",
+      "components": [
+        "newsletter signup",
+        "stats section",
+        "content sidebar",
+        "clients logos",
+        "responsive navbar"
+      ],
+      "requirement": "Fade-in and slide-in entrance animations",
+      "difficulty": "advanced"
+    }
+  },
+  {
+    "prompt": "Create a consulting firm website for professional services.\n\n**Design Style:** corporate professional\n- Color palette: blue, gray, white\n- Key characteristic: serious and trustworthy\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** budget-conscious users\n- Tone: value-focused, friendly\n\n**Required components:**\n- FAQ accordion (categorized)\n- cookie consent banner (bottom bar)\n- clients logos (infinite marquee)\n- product cards (quick view modal)\n\n\n**Specific requirement:** SEO optimized with proper meta tags\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "consulting firm website",
+      "context": "professional services",
+      "style": "corporate professional",
+      "style_colors": "blue, gray, white",
+      "style_trait": "serious and trustworthy",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "budget-conscious users",
+      "audience_tone": "value-focused, friendly",
+      "components": [
+        "FAQ accordion",
+        "cookie consent banner",
+        "clients logos",
+        "product cards"
+      ],
+      "requirement": "SEO optimized with proper meta tags",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a personal resume site for job seeking.\n\n**Design Style:** luxury premium\n- Color palette: black, gold, white\n- Key characteristic: sophisticated elegance\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** educational institutions\n- Tone: informative, accessible\n\n**Required components:**\n- booking form (with availability)\n- search bar (with autocomplete)\n- testimonials section\n\n\n**Specific requirement:** Micro-interactions on hover and click\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "personal resume site",
+      "context": "job seeking",
+      "style": "luxury premium",
+      "style_colors": "black, gold, white",
+      "style_trait": "sophisticated elegance",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "educational institutions",
+      "audience_tone": "informative, accessible",
+      "components": [
+        "booking form",
+        "search bar",
+        "testimonials section"
+      ],
+      "requirement": "Micro-interactions on hover and click",
+      "difficulty": "beginner"
+    }
+  },
+  {
+    "prompt": "Create a news portal for news and media.\n\n**Design Style:** modern and vibrant\n- Color palette: bright gradients\n- Key characteristic: saturated colors\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** small and medium businesses\n- Tone: accessible, reliable\n\n**Required components:**\n- testimonials section (single featured)\n- booking form (with availability)\n- shopping cart (sidebar drawer)\n- language selector (flags)\n- login registration\n\n\n**Specific requirement:** Must be fully responsive (mobile-first approach)\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "news portal",
+      "context": "news and media",
+      "style": "modern and vibrant",
+      "style_colors": "bright gradients",
+      "style_trait": "saturated colors",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "small and medium businesses",
+      "audience_tone": "accessible, reliable",
+      "components": [
+        "testimonials section",
+        "booking form",
+        "shopping cart",
+        "language selector",
+        "login registration"
+      ],
+      "requirement": "Must be fully responsive (mobile-first approach)",
+      "difficulty": "beginner"
+    }
+  },
+  {
+    "prompt": "Create a nonprofit organization for charity and causes.\n\n**Design Style:** food appetizing\n- Color palette: warm tones\n- Key characteristic: stimulates appetite\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** B2C companies\n- Tone: friendly, persuasive\n\n**Required components:**\n- features grid (4 columns)\n- blog post grid (card layout)\n- product reviews\n- social media links\n- language selector (flags)\n- hero section\n\n\n**Specific requirement:** Scroll-triggered animations\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "nonprofit organization",
+      "context": "charity and causes",
+      "style": "food appetizing",
+      "style_colors": "warm tones",
+      "style_trait": "stimulates appetite",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "B2C companies",
+      "audience_tone": "friendly, persuasive",
+      "components": [
+        "features grid",
+        "blog post grid",
+        "product reviews",
+        "social media links",
+        "language selector",
+        "hero section"
+      ],
+      "requirement": "Scroll-triggered animations",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a luxury boutique for premium shopping.\n\n**Design Style:** corporate professional\n- Color palette: blue, gray, white\n- Key characteristic: serious and trustworthy\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** luxury consumers\n- Tone: exclusive, sophisticated\n\n**Required components:**\n- features grid (3 columns)\n- responsive navbar\n- pricing tables (3 tiers)\n\n\n**Specific requirement:** Optimized for Core Web Vitals\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "luxury boutique",
+      "context": "premium shopping",
+      "style": "corporate professional",
+      "style_colors": "blue, gray, white",
+      "style_trait": "serious and trustworthy",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "luxury consumers",
+      "audience_tone": "exclusive, sophisticated",
+      "components": [
+        "features grid",
+        "responsive navbar",
+        "pricing tables"
+      ],
+      "requirement": "Optimized for Core Web Vitals",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a digital agency website for creative services.\n\n**Design Style:** brutalist\n- Color palette: high contrast\n- Key characteristic: large typography, raw design\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** tech startups\n- Tone: innovative, dynamic\n\n**Required components:**\n- social media links\n- product gallery\n- video section\n- language selector (dropdown)\n- stats section (counters)\n\n\n**Specific requirement:** Scroll-triggered animations\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "digital agency website",
+      "context": "creative services",
+      "style": "brutalist",
+      "style_colors": "high contrast",
+      "style_trait": "large typography, raw design",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "tech startups",
+      "audience_tone": "innovative, dynamic",
+      "components": [
+        "social media links",
+        "product gallery",
+        "video section",
+        "language selector",
+        "stats section"
+      ],
+      "requirement": "Scroll-triggered animations",
+      "difficulty": "beginner"
+    }
+  },
+  {
+    "prompt": "Create a pet products store for pet industry.\n\n**Design Style:** scandinavian\n- Color palette: light wood, white, soft\n- Key characteristic: simple and functional\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** tech startups\n- Tone: innovative, dynamic\n\n**Required components:**\n- contact form (with map integration)\n- testimonials section\n- booking form (with availability)\n\n\n**Specific requirement:** Conversion optimized (strategic CTAs)\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "pet products store",
+      "context": "pet industry",
+      "style": "scandinavian",
+      "style_colors": "light wood, white, soft",
+      "style_trait": "simple and functional",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "tech startups",
+      "audience_tone": "innovative, dynamic",
+      "components": [
+        "contact form",
+        "testimonials section",
+        "booking form"
+      ],
+      "requirement": "Conversion optimized (strategic CTAs)",
+      "difficulty": "beginner"
+    }
+  },
+  {
+    "prompt": "Create a restaurant website for food and dining.\n\n**Design Style:** eco-friendly\n- Color palette: greens, earth tones\n- Key characteristic: natural and sustainable\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** creative freelancers\n- Tone: personal, unique\n\n**Required components:**\n- booking form (date picker)\n- product cards\n- author bio section (with social links)\n- FAQ accordion (simple)\n- filters and sorting (dropdown menus)\n\n\n**Specific requirement:** Fade-in and slide-in entrance animations\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "restaurant website",
+      "context": "food and dining",
+      "style": "eco-friendly",
+      "style_colors": "greens, earth tones",
+      "style_trait": "natural and sustainable",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "creative freelancers",
+      "audience_tone": "personal, unique",
+      "components": [
+        "booking form",
+        "product cards",
+        "author bio section",
+        "FAQ accordion",
+        "filters and sorting"
+      ],
+      "requirement": "Fade-in and slide-in entrance animations",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a saaS dashboard landing for software platform.\n\n**Design Style:** luxury premium\n- Color palette: black, gold, white\n- Key characteristic: sophisticated elegance\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** creative freelancers\n- Tone: personal, unique\n\n**Required components:**\n- clients logos (carousel)\n- animated buttons\n- filters and sorting (dropdown menus)\n- responsive navbar (sidebar)\n- image gallery\n\n\n**Specific requirement:** Cross-browser compatible (Chrome, Firefox, Safari, Edge)\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "saaS dashboard landing",
+      "context": "software platform",
+      "style": "luxury premium",
+      "style_colors": "black, gold, white",
+      "style_trait": "sophisticated elegance",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "creative freelancers",
+      "audience_tone": "personal, unique",
+      "components": [
+        "clients logos",
+        "animated buttons",
+        "filters and sorting",
+        "responsive navbar",
+        "image gallery"
+      ],
+      "requirement": "Cross-browser compatible (Chrome, Firefox, Safari, Edge)",
+      "difficulty": "beginner"
+    }
+  },
+  {
+    "prompt": "Create a photographer portfolio for visual portfolio.\n\n**Design Style:** glassmorphism\n- Color palette: transparencies, blur effects\n- Key characteristic: glass-like elements\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** educational institutions\n- Tone: informative, accessible\n\n**Required components:**\n- features grid\n- pricing tables (monthly/yearly toggle)\n- video section (background video)\n- shopping cart (mini cart)\n- comprehensive footer (with newsletter signup)\n\n\n**Specific requirement:** Micro-interactions on hover and click\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "photographer portfolio",
+      "context": "visual portfolio",
+      "style": "glassmorphism",
+      "style_colors": "transparencies, blur effects",
+      "style_trait": "glass-like elements",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "educational institutions",
+      "audience_tone": "informative, accessible",
+      "components": [
+        "features grid",
+        "pricing tables",
+        "video section",
+        "shopping cart",
+        "comprehensive footer"
+      ],
+      "requirement": "Micro-interactions on hover and click",
+      "difficulty": "beginner"
+    }
+  },
+  {
+    "prompt": "Create a tech startup website for emerging company.\n\n**Design Style:** corporate professional\n- Color palette: blue, gray, white\n- Key characteristic: serious and trustworthy\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** educational institutions\n- Tone: informative, accessible\n\n**Required components:**\n- stats section (counters)\n- video section (background video)\n- FAQ accordion (categorized)\n- comprehensive footer\n- filters and sorting (top bar)\n\n\n**Specific requirement:** Must be fully responsive (mobile-first approach)\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "tech startup website",
+      "context": "emerging company",
+      "style": "corporate professional",
+      "style_colors": "blue, gray, white",
+      "style_trait": "serious and trustworthy",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "educational institutions",
+      "audience_tone": "informative, accessible",
+      "components": [
+        "stats section",
+        "video section",
+        "FAQ accordion",
+        "comprehensive footer",
+        "filters and sorting"
+      ],
+      "requirement": "Must be fully responsive (mobile-first approach)",
+      "difficulty": "advanced"
+    }
+  },
+  {
+    "prompt": "Create a solutions page for enterprise software.\n\n**Design Style:** neumorphism\n- Color palette: soft tones\n- Key characteristic: soft 3D extrusions\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** luxury consumers\n- Tone: exclusive, sophisticated\n\n**Required components:**\n- call-to-action section (inline CTA)\n- hero section (with slider)\n- contact form\n- blog post grid (card layout)\n\n\n**Specific requirement:** Intersection Observer for scroll effects\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "solutions page",
+      "context": "enterprise software",
+      "style": "neumorphism",
+      "style_colors": "soft tones",
+      "style_trait": "soft 3D extrusions",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "luxury consumers",
+      "audience_tone": "exclusive, sophisticated",
+      "components": [
+        "call-to-action section",
+        "hero section",
+        "contact form",
+        "blog post grid"
+      ],
+      "requirement": "Intersection Observer for scroll effects",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a mobile app landing page for iOS/Android application.\n\n**Design Style:** scandinavian\n- Color palette: light wood, white, soft\n- Key characteristic: simple and functional\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** creative freelancers\n- Tone: personal, unique\n\n**Required components:**\n- single post layout\n- stats section (charts)\n- call-to-action section (hero CTA)\n- author bio section (detailed)\n- video section (embedded player)\n- team section (hover effects)\n\n\n**Specific requirement:** Optimized for Core Web Vitals\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "mobile app landing page",
+      "context": "iOS/Android application",
+      "style": "scandinavian",
+      "style_colors": "light wood, white, soft",
+      "style_trait": "simple and functional",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "creative freelancers",
+      "audience_tone": "personal, unique",
+      "components": [
+        "single post layout",
+        "stats section",
+        "call-to-action section",
+        "author bio section",
+        "video section",
+        "team section"
+      ],
+      "requirement": "Optimized for Core Web Vitals",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a corporate website for B2B company.\n\n**Design Style:** elegant dark mode\n- Color palette: black, gold, dark gray\n- Key characteristic: premium dark aesthetic\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** international corporations\n- Tone: professional, serious\n\n**Required components:**\n- comprehensive footer (with newsletter signup)\n- image gallery\n- video section (background video)\n- single post layout\n- product reviews (star ratings)\n\n\n**Specific requirement:** Dark mode toggle functionality\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "corporate website",
+      "context": "B2B company",
+      "style": "elegant dark mode",
+      "style_colors": "black, gold, dark gray",
+      "style_trait": "premium dark aesthetic",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "international corporations",
+      "audience_tone": "professional, serious",
+      "components": [
+        "comprehensive footer",
+        "image gallery",
+        "video section",
+        "single post layout",
+        "product reviews"
+      ],
+      "requirement": "Dark mode toggle functionality",
+      "difficulty": "advanced"
+    }
+  },
+  {
+    "prompt": "Create a personal finance app for fintech.\n\n**Design Style:** glassmorphism\n- Color palette: transparencies, blur effects\n- Key characteristic: glass-like elements\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** B2C companies\n- Tone: friendly, persuasive\n\n**Required components:**\n- product reviews (with photos)\n- team section\n- filters and sorting (top bar)\n- call-to-action section (hero CTA)\n- author bio section (detailed)\n\n\n**Specific requirement:** SEO optimized with proper meta tags\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "personal finance app",
+      "context": "fintech",
+      "style": "glassmorphism",
+      "style_colors": "transparencies, blur effects",
+      "style_trait": "glass-like elements",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "B2C companies",
+      "audience_tone": "friendly, persuasive",
+      "components": [
+        "product reviews",
+        "team section",
+        "filters and sorting",
+        "call-to-action section",
+        "author bio section"
+      ],
+      "requirement": "SEO optimized with proper meta tags",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a dating platform for dating service.\n\n**Design Style:** minimalist and clean\n- Color palette: white, black, gray\n- Key characteristic: ample white space\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** marketing agencies\n- Tone: creative, impactful\n\n**Required components:**\n- product reviews (with photos)\n- search bar\n- cookie consent banner\n- social media links (animated)\n- blog post grid (card layout)\n- image gallery (grid)\n\n\n**Specific requirement:** Performance optimized (lazy loading, image optimization)\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "dating platform",
+      "context": "dating service",
+      "style": "minimalist and clean",
+      "style_colors": "white, black, gray",
+      "style_trait": "ample white space",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "marketing agencies",
+      "audience_tone": "creative, impactful",
+      "components": [
+        "product reviews",
+        "search bar",
+        "cookie consent banner",
+        "social media links",
+        "blog post grid",
+        "image gallery"
+      ],
+      "requirement": "Performance optimized (lazy loading, image optimization)",
+      "difficulty": "advanced"
+    }
+  },
+  {
+    "prompt": "Create a freelancer website for independent contractor.\n\n**Design Style:** neumorphism\n- Color palette: soft tones\n- Key characteristic: soft 3D extrusions\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** international corporations\n- Tone: professional, serious\n\n**Required components:**\n- booking form (with availability)\n- cookie consent banner (minimal)\n- testimonials section (grid layout)\n\n\n**Specific requirement:** Must be fully responsive (mobile-first approach)\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "freelancer website",
+      "context": "independent contractor",
+      "style": "neumorphism",
+      "style_colors": "soft tones",
+      "style_trait": "soft 3D extrusions",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "international corporations",
+      "audience_tone": "professional, serious",
+      "components": [
+        "booking form",
+        "cookie consent banner",
+        "testimonials section"
+      ],
+      "requirement": "Must be fully responsive (mobile-first approach)",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a luxury boutique for premium shopping.\n\n**Design Style:** playful and colorful\n- Color palette: pastel multicolor\n- Key characteristic: fun and approachable\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** luxury consumers\n- Tone: exclusive, sophisticated\n\n**Required components:**\n- video section (embedded player)\n- search bar (simple)\n- contact form (simple)\n\n\n**Specific requirement:** Optimized for Core Web Vitals\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "luxury boutique",
+      "context": "premium shopping",
+      "style": "playful and colorful",
+      "style_colors": "pastel multicolor",
+      "style_trait": "fun and approachable",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "luxury consumers",
+      "audience_tone": "exclusive, sophisticated",
+      "components": [
+        "video section",
+        "search bar",
+        "contact form"
+      ],
+      "requirement": "Optimized for Core Web Vitals",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a saaS dashboard landing for software platform.\n\n**Design Style:** industrial\n- Color palette: concrete, metal, dark\n- Key characteristic: raw industrial feel\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** luxury consumers\n- Tone: exclusive, sophisticated\n\n**Required components:**\n- animated buttons (primary/secondary)\n- language selector (flags)\n- pricing tables (monthly/yearly toggle)\n- content sidebar (right sidebar)\n- video section\n- booking form\n\n\n**Specific requirement:** Micro-interactions on hover and click\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "saaS dashboard landing",
+      "context": "software platform",
+      "style": "industrial",
+      "style_colors": "concrete, metal, dark",
+      "style_trait": "raw industrial feel",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "luxury consumers",
+      "audience_tone": "exclusive, sophisticated",
+      "components": [
+        "animated buttons",
+        "language selector",
+        "pricing tables",
+        "content sidebar",
+        "video section",
+        "booking form"
+      ],
+      "requirement": "Micro-interactions on hover and click",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a luxury boutique for premium shopping.\n\n**Design Style:** retro vintage\n- Color palette: sepia, desaturated\n- Key characteristic: nostalgic aesthetic\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** B2B companies\n- Tone: professional, results-driven\n\n**Required components:**\n- FAQ accordion (simple)\n- stats section (counters)\n- search bar (advanced filters)\n\n\n**Specific requirement:** Conversion optimized (strategic CTAs)\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "luxury boutique",
+      "context": "premium shopping",
+      "style": "retro vintage",
+      "style_colors": "sepia, desaturated",
+      "style_trait": "nostalgic aesthetic",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "B2B companies",
+      "audience_tone": "professional, results-driven",
+      "components": [
+        "FAQ accordion",
+        "stats section",
+        "search bar"
+      ],
+      "requirement": "Conversion optimized (strategic CTAs)",
+      "difficulty": "advanced"
+    }
+  },
+  {
+    "prompt": "Create a medical clinic site for healthcare.\n\n**Design Style:** food appetizing\n- Color palette: warm tones\n- Key characteristic: stimulates appetite\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** creative freelancers\n- Tone: personal, unique\n\n**Required components:**\n- related posts (horizontal list)\n- animated buttons (primary/secondary)\n- language selector (flags)\n- product gallery (zoom on hover)\n- single post layout (minimal)\n- responsive navbar (transparent)\n\n\n**Specific requirement:** Optimized for Core Web Vitals\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "medical clinic site",
+      "context": "healthcare",
+      "style": "food appetizing",
+      "style_colors": "warm tones",
+      "style_trait": "stimulates appetite",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "creative freelancers",
+      "audience_tone": "personal, unique",
+      "components": [
+        "related posts",
+        "animated buttons",
+        "language selector",
+        "product gallery",
+        "single post layout",
+        "responsive navbar"
+      ],
+      "requirement": "Optimized for Core Web Vitals",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a digital products store for instant downloads.\n\n**Design Style:** retro vintage\n- Color palette: sepia, desaturated\n- Key characteristic: nostalgic aesthetic\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** nonprofits\n- Tone: inspiring, transparent\n\n**Required components:**\n- blog post grid\n- language selector (dropdown)\n- cookie consent banner (minimal)\n- author bio section\n- newsletter signup (footer embedded)\n- content sidebar (right sidebar)\n\n\n**Specific requirement:** Must be fully responsive (mobile-first approach)\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "digital products store",
+      "context": "instant downloads",
+      "style": "retro vintage",
+      "style_colors": "sepia, desaturated",
+      "style_trait": "nostalgic aesthetic",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "nonprofits",
+      "audience_tone": "inspiring, transparent",
+      "components": [
+        "blog post grid",
+        "language selector",
+        "cookie consent banner",
+        "author bio section",
+        "newsletter signup",
+        "content sidebar"
+      ],
+      "requirement": "Must be fully responsive (mobile-first approach)",
+      "difficulty": "advanced"
+    }
+  },
+  {
+    "prompt": "Create a hotel booking site for hospitality.\n\n**Design Style:** playful and colorful\n- Color palette: pastel multicolor\n- Key characteristic: fun and approachable\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** international corporations\n- Tone: professional, serious\n\n**Required components:**\n- related posts (grid)\n- product reviews\n- login registration (social login)\n- social media links\n- blog post grid\n\n\n**Specific requirement:** Must be fully responsive (mobile-first approach)\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "hotel booking site",
+      "context": "hospitality",
+      "style": "playful and colorful",
+      "style_colors": "pastel multicolor",
+      "style_trait": "fun and approachable",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "international corporations",
+      "audience_tone": "professional, serious",
+      "components": [
+        "related posts",
+        "product reviews",
+        "login registration",
+        "social media links",
+        "blog post grid"
+      ],
+      "requirement": "Must be fully responsive (mobile-first approach)",
+      "difficulty": "beginner"
+    }
+  },
+  {
+    "prompt": "Create a personal finance app for fintech.\n\n**Design Style:** modern and vibrant\n- Color palette: bright gradients\n- Key characteristic: saturated colors\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** creative freelancers\n- Tone: personal, unique\n\n**Required components:**\n- comprehensive footer\n- hero section\n- booking form\n\n\n**Specific requirement:** Fade-in and slide-in entrance animations\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "personal finance app",
+      "context": "fintech",
+      "style": "modern and vibrant",
+      "style_colors": "bright gradients",
+      "style_trait": "saturated colors",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "creative freelancers",
+      "audience_tone": "personal, unique",
+      "components": [
+        "comprehensive footer",
+        "hero section",
+        "booking form"
+      ],
+      "requirement": "Fade-in and slide-in entrance animations",
+      "difficulty": "beginner"
+    }
+  },
+  {
+    "prompt": "Create a real estate agency for property listings.\n\n**Design Style:** elegant dark mode\n- Color palette: black, gold, dark gray\n- Key characteristic: premium dark aesthetic\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** nonprofits\n- Tone: inspiring, transparent\n\n**Required components:**\n- content sidebar (left sidebar)\n- clients logos (grid)\n- team section (hover effects)\n- filters and sorting\n- image gallery (grid)\n\n\n**Specific requirement:** Parallax scrolling effects\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "real estate agency",
+      "context": "property listings",
+      "style": "elegant dark mode",
+      "style_colors": "black, gold, dark gray",
+      "style_trait": "premium dark aesthetic",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "nonprofits",
+      "audience_tone": "inspiring, transparent",
+      "components": [
+        "content sidebar",
+        "clients logos",
+        "team section",
+        "filters and sorting",
+        "image gallery"
+      ],
+      "requirement": "Parallax scrolling effects",
+      "difficulty": "beginner"
+    }
+  },
+  {
+    "prompt": "Create a freelancer website for independent contractor.\n\n**Design Style:** elegant dark mode\n- Color palette: black, gold, dark gray\n- Key characteristic: premium dark aesthetic\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** B2B companies\n- Tone: professional, results-driven\n\n**Required components:**\n- content sidebar (left sidebar)\n- comprehensive footer\n- product cards (quick view modal)\n- product reviews (detailed reviews)\n- clients logos (grid)\n- responsive navbar\n\n\n**Specific requirement:** Conversion optimized (strategic CTAs)\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "freelancer website",
+      "context": "independent contractor",
+      "style": "elegant dark mode",
+      "style_colors": "black, gold, dark gray",
+      "style_trait": "premium dark aesthetic",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "B2B companies",
+      "audience_tone": "professional, results-driven",
+      "components": [
+        "content sidebar",
+        "comprehensive footer",
+        "product cards",
+        "product reviews",
+        "clients logos",
+        "responsive navbar"
+      ],
+      "requirement": "Conversion optimized (strategic CTAs)",
+      "difficulty": "advanced"
+    }
+  },
+  {
+    "prompt": "Create a sports team website for sports organization.\n\n**Design Style:** retro vintage\n- Color palette: sepia, desaturated\n- Key characteristic: nostalgic aesthetic\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** nonprofits\n- Tone: inspiring, transparent\n\n**Required components:**\n- product reviews\n- booking form (with availability)\n- pricing tables (comparison view)\n- shopping cart\n- animated buttons (primary/secondary)\n\n\n**Specific requirement:** Scroll-triggered animations\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "sports team website",
+      "context": "sports organization",
+      "style": "retro vintage",
+      "style_colors": "sepia, desaturated",
+      "style_trait": "nostalgic aesthetic",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "nonprofits",
+      "audience_tone": "inspiring, transparent",
+      "components": [
+        "product reviews",
+        "booking form",
+        "pricing tables",
+        "shopping cart",
+        "animated buttons"
+      ],
+      "requirement": "Scroll-triggered animations",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a subscription box site for monthly subscription.\n\n**Design Style:** luxury premium\n- Color palette: black, gold, white\n- Key characteristic: sophisticated elegance\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** B2B companies\n- Tone: professional, results-driven\n\n**Required components:**\n- responsive navbar (transparent)\n- newsletter signup (footer embedded)\n- pricing tables (comparison view)\n- booking form (date picker)\n- call-to-action section\n\n\n**Specific requirement:** Smooth CSS transitions and animations\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "subscription box site",
+      "context": "monthly subscription",
+      "style": "luxury premium",
+      "style_colors": "black, gold, white",
+      "style_trait": "sophisticated elegance",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "B2B companies",
+      "audience_tone": "professional, results-driven",
+      "components": [
+        "responsive navbar",
+        "newsletter signup",
+        "pricing tables",
+        "booking form",
+        "call-to-action section"
+      ],
+      "requirement": "Smooth CSS transitions and animations",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a luxury boutique for premium shopping.\n\n**Design Style:** futuristic tech\n- Color palette: neon, cyberpunk\n- Key characteristic: high-tech appearance\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** nonprofits\n- Tone: inspiring, transparent\n\n**Required components:**\n- video section (background video)\n- blog post grid\n- single post layout\n- social media links\n- shopping cart (mini cart)\n\n\n**Specific requirement:** Conversion optimized (strategic CTAs)\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "luxury boutique",
+      "context": "premium shopping",
+      "style": "futuristic tech",
+      "style_colors": "neon, cyberpunk",
+      "style_trait": "high-tech appearance",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "nonprofits",
+      "audience_tone": "inspiring, transparent",
+      "components": [
+        "video section",
+        "blog post grid",
+        "single post layout",
+        "social media links",
+        "shopping cart"
+      ],
+      "requirement": "Conversion optimized (strategic CTAs)",
+      "difficulty": "beginner"
+    }
+  },
+  {
+    "prompt": "Create a accessories shop for small products.\n\n**Design Style:** glassmorphism\n- Color palette: transparencies, blur effects\n- Key characteristic: glass-like elements\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** marketing agencies\n- Tone: creative, impactful\n\n**Required components:**\n- image gallery\n- newsletter signup\n- product gallery (zoom on hover)\n- search bar\n- content sidebar\n\n\n**Specific requirement:** Parallax scrolling effects\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "accessories shop",
+      "context": "small products",
+      "style": "glassmorphism",
+      "style_colors": "transparencies, blur effects",
+      "style_trait": "glass-like elements",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "marketing agencies",
+      "audience_tone": "creative, impactful",
+      "components": [
+        "image gallery",
+        "newsletter signup",
+        "product gallery",
+        "search bar",
+        "content sidebar"
+      ],
+      "requirement": "Parallax scrolling effects",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a saaS dashboard landing for software platform.\n\n**Design Style:** scandinavian\n- Color palette: light wood, white, soft\n- Key characteristic: simple and functional\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** budget-conscious users\n- Tone: value-focused, friendly\n\n**Required components:**\n- cookie consent banner\n- animated buttons (primary/secondary)\n- blog post grid (list view)\n- contact form (with map integration)\n- features grid (3 columns)\n\n\n**Specific requirement:** Must be fully responsive (mobile-first approach)\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "saaS dashboard landing",
+      "context": "software platform",
+      "style": "scandinavian",
+      "style_colors": "light wood, white, soft",
+      "style_trait": "simple and functional",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "budget-conscious users",
+      "audience_tone": "value-focused, friendly",
+      "components": [
+        "cookie consent banner",
+        "animated buttons",
+        "blog post grid",
+        "contact form",
+        "features grid"
+      ],
+      "requirement": "Must be fully responsive (mobile-first approach)",
+      "difficulty": "beginner"
+    }
+  },
+  {
+    "prompt": "Create a solutions page for enterprise software.\n\n**Design Style:** futuristic tech\n- Color palette: neon, cyberpunk\n- Key characteristic: high-tech appearance\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** creative freelancers\n- Tone: personal, unique\n\n**Required components:**\n- search bar\n- related posts (grid)\n- product cards (quick view modal)\n- newsletter signup\n- language selector (dropdown)\n- video section (background video)\n\n\n**Specific requirement:** SEO optimized with proper meta tags\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "solutions page",
+      "context": "enterprise software",
+      "style": "futuristic tech",
+      "style_colors": "neon, cyberpunk",
+      "style_trait": "high-tech appearance",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "creative freelancers",
+      "audience_tone": "personal, unique",
+      "components": [
+        "search bar",
+        "related posts",
+        "product cards",
+        "newsletter signup",
+        "language selector",
+        "video section"
+      ],
+      "requirement": "SEO optimized with proper meta tags",
+      "difficulty": "advanced"
+    }
+  },
+  {
+    "prompt": "Create a subscription box site for monthly subscription.\n\n**Design Style:** retro vintage\n- Color palette: sepia, desaturated\n- Key characteristic: nostalgic aesthetic\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** international corporations\n- Tone: professional, serious\n\n**Required components:**\n- testimonials section (single featured)\n- clients logos (carousel)\n- responsive navbar\n- call-to-action section (sticky bar)\n\n\n**Specific requirement:** Performance optimized (lazy loading, image optimization)\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "subscription box site",
+      "context": "monthly subscription",
+      "style": "retro vintage",
+      "style_colors": "sepia, desaturated",
+      "style_trait": "nostalgic aesthetic",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "international corporations",
+      "audience_tone": "professional, serious",
+      "components": [
+        "testimonials section",
+        "clients logos",
+        "responsive navbar",
+        "call-to-action section"
+      ],
+      "requirement": "Performance optimized (lazy loading, image optimization)",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a online course landing page for digital education.\n\n**Design Style:** neumorphism\n- Color palette: soft tones\n- Key characteristic: soft 3D extrusions\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** luxury consumers\n- Tone: exclusive, sophisticated\n\n**Required components:**\n- video section (background video)\n- team section\n- search bar\n- stats section (progress bars)\n\n\n**Specific requirement:** Intersection Observer for scroll effects\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "online course landing page",
+      "context": "digital education",
+      "style": "neumorphism",
+      "style_colors": "soft tones",
+      "style_trait": "soft 3D extrusions",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "luxury consumers",
+      "audience_tone": "exclusive, sophisticated",
+      "components": [
+        "video section",
+        "team section",
+        "search bar",
+        "stats section"
+      ],
+      "requirement": "Intersection Observer for scroll effects",
+      "difficulty": "advanced"
+    }
+  },
+  {
+    "prompt": "Create a designer portfolio for creative professional.\n\n**Design Style:** industrial\n- Color palette: concrete, metal, dark\n- Key characteristic: raw industrial feel\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** nonprofits\n- Tone: inspiring, transparent\n\n**Required components:**\n- author bio section (detailed)\n- shopping cart (mini cart)\n- language selector\n- animated buttons\n- pricing tables (monthly/yearly toggle)\n\n\n**Specific requirement:** Parallax scrolling effects\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "designer portfolio",
+      "context": "creative professional",
+      "style": "industrial",
+      "style_colors": "concrete, metal, dark",
+      "style_trait": "raw industrial feel",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "nonprofits",
+      "audience_tone": "inspiring, transparent",
+      "components": [
+        "author bio section",
+        "shopping cart",
+        "language selector",
+        "animated buttons",
+        "pricing tables"
+      ],
+      "requirement": "Parallax scrolling effects",
+      "difficulty": "advanced"
+    }
+  },
+  {
+    "prompt": "Create a corporate website for B2B company.\n\n**Design Style:** retro vintage\n- Color palette: sepia, desaturated\n- Key characteristic: nostalgic aesthetic\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** luxury consumers\n- Tone: exclusive, sophisticated\n\n**Required components:**\n- cookie consent banner (popup)\n- animated buttons (with hover effects)\n- shopping cart (dedicated page)\n- contact form (multi-step)\n\n\n**Specific requirement:** Intersection Observer for scroll effects\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "corporate website",
+      "context": "B2B company",
+      "style": "retro vintage",
+      "style_colors": "sepia, desaturated",
+      "style_trait": "nostalgic aesthetic",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "luxury consumers",
+      "audience_tone": "exclusive, sophisticated",
+      "components": [
+        "cookie consent banner",
+        "animated buttons",
+        "shopping cart",
+        "contact form"
+      ],
+      "requirement": "Intersection Observer for scroll effects",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a nonprofit organization for charity and causes.\n\n**Design Style:** elegant dark mode\n- Color palette: black, gold, dark gray\n- Key characteristic: premium dark aesthetic\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** B2B companies\n- Tone: professional, results-driven\n\n**Required components:**\n- product gallery\n- blog post grid\n- newsletter signup\n- call-to-action section\n- related posts (horizontal list)\n- shopping cart (sidebar drawer)\n\n\n**Specific requirement:** Scroll-triggered animations\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "nonprofit organization",
+      "context": "charity and causes",
+      "style": "elegant dark mode",
+      "style_colors": "black, gold, dark gray",
+      "style_trait": "premium dark aesthetic",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "B2B companies",
+      "audience_tone": "professional, results-driven",
+      "components": [
+        "product gallery",
+        "blog post grid",
+        "newsletter signup",
+        "call-to-action section",
+        "related posts",
+        "shopping cart"
+      ],
+      "requirement": "Scroll-triggered animations",
+      "difficulty": "advanced"
+    }
+  },
+  {
+    "prompt": "Create a personal finance app for fintech.\n\n**Design Style:** industrial\n- Color palette: concrete, metal, dark\n- Key characteristic: raw industrial feel\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** tech startups\n- Tone: innovative, dynamic\n\n**Required components:**\n- language selector (flags)\n- animated buttons (with icons)\n- features grid (3 columns)\n- login registration (multi-step)\n- shopping cart (mini cart)\n\n\n**Specific requirement:** Performance optimized (lazy loading, image optimization)\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "personal finance app",
+      "context": "fintech",
+      "style": "industrial",
+      "style_colors": "concrete, metal, dark",
+      "style_trait": "raw industrial feel",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "tech startups",
+      "audience_tone": "innovative, dynamic",
+      "components": [
+        "language selector",
+        "animated buttons",
+        "features grid",
+        "login registration",
+        "shopping cart"
+      ],
+      "requirement": "Performance optimized (lazy loading, image optimization)",
+      "difficulty": "beginner"
+    }
+  },
+  {
+    "prompt": "Create a freelancer website for independent contractor.\n\n**Design Style:** minimalist and clean\n- Color palette: white, black, gray\n- Key characteristic: ample white space\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** small and medium businesses\n- Tone: accessible, reliable\n\n**Required components:**\n- social media links (animated)\n- team section\n- stats section (charts)\n\n\n**Specific requirement:** Performance optimized (lazy loading, image optimization)\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "freelancer website",
+      "context": "independent contractor",
+      "style": "minimalist and clean",
+      "style_colors": "white, black, gray",
+      "style_trait": "ample white space",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "small and medium businesses",
+      "audience_tone": "accessible, reliable",
+      "components": [
+        "social media links",
+        "team section",
+        "stats section"
+      ],
+      "requirement": "Performance optimized (lazy loading, image optimization)",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a real estate agency for property listings.\n\n**Design Style:** neumorphism\n- Color palette: soft tones\n- Key characteristic: soft 3D extrusions\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** educational institutions\n- Tone: informative, accessible\n\n**Required components:**\n- newsletter signup (modal popup)\n- social media links (with labels)\n- filters and sorting (dropdown menus)\n- product cards\n- content sidebar\n- testimonials section (single featured)\n\n\n**Specific requirement:** Accessible (WCAG 2.1 AA compliant)\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "real estate agency",
+      "context": "property listings",
+      "style": "neumorphism",
+      "style_colors": "soft tones",
+      "style_trait": "soft 3D extrusions",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "educational institutions",
+      "audience_tone": "informative, accessible",
+      "components": [
+        "newsletter signup",
+        "social media links",
+        "filters and sorting",
+        "product cards",
+        "content sidebar",
+        "testimonials section"
+      ],
+      "requirement": "Accessible (WCAG 2.1 AA compliant)",
+      "difficulty": "advanced"
+    }
+  },
+  {
+    "prompt": "Create a nonprofit organization for charity and causes.\n\n**Design Style:** scandinavian\n- Color palette: light wood, white, soft\n- Key characteristic: simple and functional\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** nonprofits\n- Tone: inspiring, transparent\n\n**Required components:**\n- single post layout (magazine style)\n- clients logos (infinite marquee)\n- shopping cart\n- related posts (grid)\n- social media links\n- newsletter signup (footer embedded)\n\n\n**Specific requirement:** Conversion optimized (strategic CTAs)\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "nonprofit organization",
+      "context": "charity and causes",
+      "style": "scandinavian",
+      "style_colors": "light wood, white, soft",
+      "style_trait": "simple and functional",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "nonprofits",
+      "audience_tone": "inspiring, transparent",
+      "components": [
+        "single post layout",
+        "clients logos",
+        "shopping cart",
+        "related posts",
+        "social media links",
+        "newsletter signup"
+      ],
+      "requirement": "Conversion optimized (strategic CTAs)",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a artist portfolio for visual artist.\n\n**Design Style:** playful and colorful\n- Color palette: pastel multicolor\n- Key characteristic: fun and approachable\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** tech startups\n- Tone: innovative, dynamic\n\n**Required components:**\n- image gallery (grid)\n- animated buttons\n- social media links (with labels)\n- responsive navbar (mega menu)\n- stats section (charts)\n\n\n**Specific requirement:** Accessible (WCAG 2.1 AA compliant)\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "artist portfolio",
+      "context": "visual artist",
+      "style": "playful and colorful",
+      "style_colors": "pastel multicolor",
+      "style_trait": "fun and approachable",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "tech startups",
+      "audience_tone": "innovative, dynamic",
+      "components": [
+        "image gallery",
+        "animated buttons",
+        "social media links",
+        "responsive navbar",
+        "stats section"
+      ],
+      "requirement": "Accessible (WCAG 2.1 AA compliant)",
+      "difficulty": "advanced"
+    }
+  },
+  {
+    "prompt": "Create a personal finance app for fintech.\n\n**Design Style:** medical clean\n- Color palette: light blue, white\n- Key characteristic: hygienic and trustworthy\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** financial services\n- Tone: secure, professional\n\n**Required components:**\n- comprehensive footer (multi-column)\n- filters and sorting (top bar)\n- language selector (text only)\n- team section (cards)\n- product reviews (with photos)\n- blog post grid\n\n\n**Specific requirement:** Parallax scrolling effects\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "personal finance app",
+      "context": "fintech",
+      "style": "medical clean",
+      "style_colors": "light blue, white",
+      "style_trait": "hygienic and trustworthy",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "financial services",
+      "audience_tone": "secure, professional",
+      "components": [
+        "comprehensive footer",
+        "filters and sorting",
+        "language selector",
+        "team section",
+        "product reviews",
+        "blog post grid"
+      ],
+      "requirement": "Parallax scrolling effects",
+      "difficulty": "beginner"
+    }
+  },
+  {
+    "prompt": "Create a mobile app landing page for iOS/Android application.\n\n**Design Style:** eco-friendly\n- Color palette: greens, earth tones\n- Key characteristic: natural and sustainable\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** marketing agencies\n- Tone: creative, impactful\n\n**Required components:**\n- video section\n- stats section\n- booking form (with availability)\n- call-to-action section (inline CTA)\n- contact form (simple)\n\n\n**Specific requirement:** Cross-browser compatible (Chrome, Firefox, Safari, Edge)\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "mobile app landing page",
+      "context": "iOS/Android application",
+      "style": "eco-friendly",
+      "style_colors": "greens, earth tones",
+      "style_trait": "natural and sustainable",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "marketing agencies",
+      "audience_tone": "creative, impactful",
+      "components": [
+        "video section",
+        "stats section",
+        "booking form",
+        "call-to-action section",
+        "contact form"
+      ],
+      "requirement": "Cross-browser compatible (Chrome, Firefox, Safari, Edge)",
+      "difficulty": "beginner"
+    }
+  },
+  {
+    "prompt": "Create a medical clinic site for healthcare.\n\n**Design Style:** retro vintage\n- Color palette: sepia, desaturated\n- Key characteristic: nostalgic aesthetic\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** marketing agencies\n- Tone: creative, impactful\n\n**Required components:**\n- social media links\n- product gallery (360 view)\n- clients logos\n\n\n**Specific requirement:** Fade-in and slide-in entrance animations\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "medical clinic site",
+      "context": "healthcare",
+      "style": "retro vintage",
+      "style_colors": "sepia, desaturated",
+      "style_trait": "nostalgic aesthetic",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "marketing agencies",
+      "audience_tone": "creative, impactful",
+      "components": [
+        "social media links",
+        "product gallery",
+        "clients logos"
+      ],
+      "requirement": "Fade-in and slide-in entrance animations",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a electronics store for tech products.\n\n**Design Style:** industrial\n- Color palette: concrete, metal, dark\n- Key characteristic: raw industrial feel\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** creative freelancers\n- Tone: personal, unique\n\n**Required components:**\n- image gallery\n- team section (cards)\n- newsletter signup (footer embedded)\n- product gallery (thumbnails)\n- contact form (with map integration)\n- animated buttons (primary/secondary)\n\n\n**Specific requirement:** Scroll-triggered animations\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "electronics store",
+      "context": "tech products",
+      "style": "industrial",
+      "style_colors": "concrete, metal, dark",
+      "style_trait": "raw industrial feel",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "creative freelancers",
+      "audience_tone": "personal, unique",
+      "components": [
+        "image gallery",
+        "team section",
+        "newsletter signup",
+        "product gallery",
+        "contact form",
+        "animated buttons"
+      ],
+      "requirement": "Scroll-triggered animations",
+      "difficulty": "advanced"
+    }
+  },
+  {
+    "prompt": "Create a online learning platform for education.\n\n**Design Style:** futuristic tech\n- Color palette: neon, cyberpunk\n- Key characteristic: high-tech appearance\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** healthcare providers\n- Tone: trustworthy, empathetic\n\n**Required components:**\n- search bar (with autocomplete)\n- newsletter signup\n- product cards (grid layout)\n- FAQ accordion (categorized)\n- image gallery\n\n\n**Specific requirement:** Intersection Observer for scroll effects\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "online learning platform",
+      "context": "education",
+      "style": "futuristic tech",
+      "style_colors": "neon, cyberpunk",
+      "style_trait": "high-tech appearance",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "healthcare providers",
+      "audience_tone": "trustworthy, empathetic",
+      "components": [
+        "search bar",
+        "newsletter signup",
+        "product cards",
+        "FAQ accordion",
+        "image gallery"
+      ],
+      "requirement": "Intersection Observer for scroll effects",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a personal blog for personal content.\n\n**Design Style:** food appetizing\n- Color palette: warm tones\n- Key characteristic: stimulates appetite\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** creative freelancers\n- Tone: personal, unique\n\n**Required components:**\n- shopping cart (dedicated page)\n- clients logos (grid)\n- product cards (grid layout)\n- cookie consent banner (bottom bar)\n- product gallery (360 view)\n\n\n**Specific requirement:** Accessible (WCAG 2.1 AA compliant)\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "personal blog",
+      "context": "personal content",
+      "style": "food appetizing",
+      "style_colors": "warm tones",
+      "style_trait": "stimulates appetite",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "creative freelancers",
+      "audience_tone": "personal, unique",
+      "components": [
+        "shopping cart",
+        "clients logos",
+        "product cards",
+        "cookie consent banner",
+        "product gallery"
+      ],
+      "requirement": "Accessible (WCAG 2.1 AA compliant)",
+      "difficulty": "advanced"
+    }
+  },
+  {
+    "prompt": "Create a personal resume site for job seeking.\n\n**Design Style:** luxury premium\n- Color palette: black, gold, white\n- Key characteristic: sophisticated elegance\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** luxury consumers\n- Tone: exclusive, sophisticated\n\n**Required components:**\n- product cards (quick view modal)\n- team section (hover effects)\n- social media links (animated)\n\n\n**Specific requirement:** Scroll-triggered animations\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "personal resume site",
+      "context": "job seeking",
+      "style": "luxury premium",
+      "style_colors": "black, gold, white",
+      "style_trait": "sophisticated elegance",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "luxury consumers",
+      "audience_tone": "exclusive, sophisticated",
+      "components": [
+        "product cards",
+        "team section",
+        "social media links"
+      ],
+      "requirement": "Scroll-triggered animations",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a webinar landing page for online event.\n\n**Design Style:** neumorphism\n- Color palette: soft tones\n- Key characteristic: soft 3D extrusions\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** tech startups\n- Tone: innovative, dynamic\n\n**Required components:**\n- search bar\n- testimonials section\n- social media links\n- filters and sorting (sidebar filters)\n- call-to-action section\n\n\n**Specific requirement:** Dark mode toggle functionality\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "webinar landing page",
+      "context": "online event",
+      "style": "neumorphism",
+      "style_colors": "soft tones",
+      "style_trait": "soft 3D extrusions",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "tech startups",
+      "audience_tone": "innovative, dynamic",
+      "components": [
+        "search bar",
+        "testimonials section",
+        "social media links",
+        "filters and sorting",
+        "call-to-action section"
+      ],
+      "requirement": "Dark mode toggle functionality",
+      "difficulty": "advanced"
+    }
+  },
+  {
+    "prompt": "Create a saaS dashboard landing for software platform.\n\n**Design Style:** medical clean\n- Color palette: light blue, white\n- Key characteristic: hygienic and trustworthy\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** B2B companies\n- Tone: professional, results-driven\n\n**Required components:**\n- stats section (charts)\n- animated buttons (with hover effects)\n- login registration\n- product reviews (detailed reviews)\n- features grid (3 columns)\n- call-to-action section (hero CTA)\n\n\n**Specific requirement:** Fade-in and slide-in entrance animations\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "saaS dashboard landing",
+      "context": "software platform",
+      "style": "medical clean",
+      "style_colors": "light blue, white",
+      "style_trait": "hygienic and trustworthy",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "B2B companies",
+      "audience_tone": "professional, results-driven",
+      "components": [
+        "stats section",
+        "animated buttons",
+        "login registration",
+        "product reviews",
+        "features grid",
+        "call-to-action section"
+      ],
+      "requirement": "Fade-in and slide-in entrance animations",
+      "difficulty": "advanced"
+    }
+  },
+  {
+    "prompt": "Create a developer portfolio for tech portfolio.\n\n**Design Style:** luxury premium\n- Color palette: black, gold, white\n- Key characteristic: sophisticated elegance\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** B2C companies\n- Tone: friendly, persuasive\n\n**Required components:**\n- team section (hover effects)\n- social media links (icons only)\n- pricing tables (3 tiers)\n- login registration (multi-step)\n\n\n**Specific requirement:** Smooth CSS transitions and animations\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "developer portfolio",
+      "context": "tech portfolio",
+      "style": "luxury premium",
+      "style_colors": "black, gold, white",
+      "style_trait": "sophisticated elegance",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "B2C companies",
+      "audience_tone": "friendly, persuasive",
+      "components": [
+        "team section",
+        "social media links",
+        "pricing tables",
+        "login registration"
+      ],
+      "requirement": "Smooth CSS transitions and animations",
+      "difficulty": "beginner"
+    }
+  },
+  {
+    "prompt": "Create a online course landing page for digital education.\n\n**Design Style:** glassmorphism\n- Color palette: transparencies, blur effects\n- Key characteristic: glass-like elements\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** budget-conscious users\n- Tone: value-focused, friendly\n\n**Required components:**\n- blog post grid (card layout)\n- stats section (progress bars)\n- responsive navbar\n- shopping cart\n\n\n**Specific requirement:** Optimized for Core Web Vitals\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "online course landing page",
+      "context": "digital education",
+      "style": "glassmorphism",
+      "style_colors": "transparencies, blur effects",
+      "style_trait": "glass-like elements",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "budget-conscious users",
+      "audience_tone": "value-focused, friendly",
+      "components": [
+        "blog post grid",
+        "stats section",
+        "responsive navbar",
+        "shopping cart"
+      ],
+      "requirement": "Optimized for Core Web Vitals",
+      "difficulty": "advanced"
+    }
+  },
+  {
+    "prompt": "Create a corporate website for B2B company.\n\n**Design Style:** playful and colorful\n- Color palette: pastel multicolor\n- Key characteristic: fun and approachable\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** B2B companies\n- Tone: professional, results-driven\n\n**Required components:**\n- product reviews\n- hero section (with video background)\n- contact form (multi-step)\n- product cards (list view)\n\n\n**Specific requirement:** Intersection Observer for scroll effects\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "corporate website",
+      "context": "B2B company",
+      "style": "playful and colorful",
+      "style_colors": "pastel multicolor",
+      "style_trait": "fun and approachable",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "B2B companies",
+      "audience_tone": "professional, results-driven",
+      "components": [
+        "product reviews",
+        "hero section",
+        "contact form",
+        "product cards"
+      ],
+      "requirement": "Intersection Observer for scroll effects",
+      "difficulty": "advanced"
+    }
+  },
+  {
+    "prompt": "Create a pet products store for pet industry.\n\n**Design Style:** elegant dark mode\n- Color palette: black, gold, dark gray\n- Key characteristic: premium dark aesthetic\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** educational institutions\n- Tone: informative, accessible\n\n**Required components:**\n- filters and sorting\n- social media links (with labels)\n- hero section (with video background)\n\n\n**Specific requirement:** Performance optimized (lazy loading, image optimization)\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "pet products store",
+      "context": "pet industry",
+      "style": "elegant dark mode",
+      "style_colors": "black, gold, dark gray",
+      "style_trait": "premium dark aesthetic",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "educational institutions",
+      "audience_tone": "informative, accessible",
+      "components": [
+        "filters and sorting",
+        "social media links",
+        "hero section"
+      ],
+      "requirement": "Performance optimized (lazy loading, image optimization)",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a gym fitness website for fitness center.\n\n**Design Style:** corporate professional\n- Color palette: blue, gray, white\n- Key characteristic: serious and trustworthy\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** B2B companies\n- Tone: professional, results-driven\n\n**Required components:**\n- testimonials section (single featured)\n- FAQ accordion (with search)\n- shopping cart (dedicated page)\n- product reviews\n\n\n**Specific requirement:** Dark mode toggle functionality\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "gym fitness website",
+      "context": "fitness center",
+      "style": "corporate professional",
+      "style_colors": "blue, gray, white",
+      "style_trait": "serious and trustworthy",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "B2B companies",
+      "audience_tone": "professional, results-driven",
+      "components": [
+        "testimonials section",
+        "FAQ accordion",
+        "shopping cart",
+        "product reviews"
+      ],
+      "requirement": "Dark mode toggle functionality",
+      "difficulty": "advanced"
+    }
+  },
+  {
+    "prompt": "Create a tech startup website for emerging company.\n\n**Design Style:** glassmorphism\n- Color palette: transparencies, blur effects\n- Key characteristic: glass-like elements\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** nonprofits\n- Tone: inspiring, transparent\n\n**Required components:**\n- blog post grid\n- call-to-action section (sticky bar)\n- search bar\n- newsletter signup (footer embedded)\n- login registration (simple form)\n- content sidebar\n\n\n**Specific requirement:** Performance optimized (lazy loading, image optimization)\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "tech startup website",
+      "context": "emerging company",
+      "style": "glassmorphism",
+      "style_colors": "transparencies, blur effects",
+      "style_trait": "glass-like elements",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "nonprofits",
+      "audience_tone": "inspiring, transparent",
+      "components": [
+        "blog post grid",
+        "call-to-action section",
+        "search bar",
+        "newsletter signup",
+        "login registration",
+        "content sidebar"
+      ],
+      "requirement": "Performance optimized (lazy loading, image optimization)",
+      "difficulty": "beginner"
+    }
+  },
+  {
+    "prompt": "Create a consulting firm website for professional services.\n\n**Design Style:** food appetizing\n- Color palette: warm tones\n- Key characteristic: stimulates appetite\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** millennials and Gen Z\n- Tone: modern, authentic\n\n**Required components:**\n- FAQ accordion (categorized)\n- features grid (4 columns)\n- blog post grid (masonry)\n- team section\n- call-to-action section\n\n\n**Specific requirement:** Parallax scrolling effects\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "consulting firm website",
+      "context": "professional services",
+      "style": "food appetizing",
+      "style_colors": "warm tones",
+      "style_trait": "stimulates appetite",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "millennials and Gen Z",
+      "audience_tone": "modern, authentic",
+      "components": [
+        "FAQ accordion",
+        "features grid",
+        "blog post grid",
+        "team section",
+        "call-to-action section"
+      ],
+      "requirement": "Parallax scrolling effects",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a author website for published writer.\n\n**Design Style:** elegant dark mode\n- Color palette: black, gold, dark gray\n- Key characteristic: premium dark aesthetic\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** international corporations\n- Tone: professional, serious\n\n**Required components:**\n- search bar (advanced filters)\n- video section (modal popup)\n- features grid (alternating layout)\n- contact form (with map integration)\n- cookie consent banner (minimal)\n- shopping cart (mini cart)\n\n\n**Specific requirement:** Fade-in and slide-in entrance animations\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "author website",
+      "context": "published writer",
+      "style": "elegant dark mode",
+      "style_colors": "black, gold, dark gray",
+      "style_trait": "premium dark aesthetic",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "international corporations",
+      "audience_tone": "professional, serious",
+      "components": [
+        "search bar",
+        "video section",
+        "features grid",
+        "contact form",
+        "cookie consent banner",
+        "shopping cart"
+      ],
+      "requirement": "Fade-in and slide-in entrance animations",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a corporate website for B2B company.\n\n**Design Style:** brutalist\n- Color palette: high contrast\n- Key characteristic: large typography, raw design\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** millennials and Gen Z\n- Tone: modern, authentic\n\n**Required components:**\n- blog post grid (list view)\n- single post layout\n- responsive navbar (sticky)\n- contact form\n- stats section (charts)\n\n\n**Specific requirement:** Intersection Observer for scroll effects\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "corporate website",
+      "context": "B2B company",
+      "style": "brutalist",
+      "style_colors": "high contrast",
+      "style_trait": "large typography, raw design",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "millennials and Gen Z",
+      "audience_tone": "modern, authentic",
+      "components": [
+        "blog post grid",
+        "single post layout",
+        "responsive navbar",
+        "contact form",
+        "stats section"
+      ],
+      "requirement": "Intersection Observer for scroll effects",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a medical clinic site for healthcare.\n\n**Design Style:** eco-friendly\n- Color palette: greens, earth tones\n- Key characteristic: natural and sustainable\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** B2B companies\n- Tone: professional, results-driven\n\n**Required components:**\n- pricing tables (comparison view)\n- features grid (4 columns)\n- stats section (counters)\n- clients logos (carousel)\n- shopping cart (sidebar drawer)\n\n\n**Specific requirement:** Smooth CSS transitions and animations\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "medical clinic site",
+      "context": "healthcare",
+      "style": "eco-friendly",
+      "style_colors": "greens, earth tones",
+      "style_trait": "natural and sustainable",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "B2B companies",
+      "audience_tone": "professional, results-driven",
+      "components": [
+        "pricing tables",
+        "features grid",
+        "stats section",
+        "clients logos",
+        "shopping cart"
+      ],
+      "requirement": "Smooth CSS transitions and animations",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a religious organization for faith community.\n\n**Design Style:** scandinavian\n- Color palette: light wood, white, soft\n- Key characteristic: simple and functional\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** tech startups\n- Tone: innovative, dynamic\n\n**Required components:**\n- features grid\n- responsive navbar\n- image gallery (masonry)\n- stats section (charts)\n- social media links\n- related posts (horizontal list)\n\n\n**Specific requirement:** Performance optimized (lazy loading, image optimization)\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "religious organization",
+      "context": "faith community",
+      "style": "scandinavian",
+      "style_colors": "light wood, white, soft",
+      "style_trait": "simple and functional",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "tech startups",
+      "audience_tone": "innovative, dynamic",
+      "components": [
+        "features grid",
+        "responsive navbar",
+        "image gallery",
+        "stats section",
+        "social media links",
+        "related posts"
+      ],
+      "requirement": "Performance optimized (lazy loading, image optimization)",
+      "difficulty": "beginner"
+    }
+  },
+  {
+    "prompt": "Create a conference event site for event management.\n\n**Design Style:** luxury premium\n- Color palette: black, gold, white\n- Key characteristic: sophisticated elegance\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** B2C companies\n- Tone: friendly, persuasive\n\n**Required components:**\n- video section (modal popup)\n- hero section (split screen)\n- social media links (with labels)\n\n\n**Specific requirement:** Optimized for Core Web Vitals\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "conference event site",
+      "context": "event management",
+      "style": "luxury premium",
+      "style_colors": "black, gold, white",
+      "style_trait": "sophisticated elegance",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "B2C companies",
+      "audience_tone": "friendly, persuasive",
+      "components": [
+        "video section",
+        "hero section",
+        "social media links"
+      ],
+      "requirement": "Optimized for Core Web Vitals",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a tech startup website for emerging company.\n\n**Design Style:** medical clean\n- Color palette: light blue, white\n- Key characteristic: hygienic and trustworthy\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** B2B companies\n- Tone: professional, results-driven\n\n**Required components:**\n- content sidebar (left sidebar)\n- comprehensive footer (minimal)\n- login registration (multi-step)\n- video section (modal popup)\n- features grid (3 columns)\n- team section (cards)\n\n\n**Specific requirement:** Accessible (WCAG 2.1 AA compliant)\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "tech startup website",
+      "context": "emerging company",
+      "style": "medical clean",
+      "style_colors": "light blue, white",
+      "style_trait": "hygienic and trustworthy",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "B2B companies",
+      "audience_tone": "professional, results-driven",
+      "components": [
+        "content sidebar",
+        "comprehensive footer",
+        "login registration",
+        "video section",
+        "features grid",
+        "team section"
+      ],
+      "requirement": "Accessible (WCAG 2.1 AA compliant)",
+      "difficulty": "advanced"
+    }
+  },
+  {
+    "prompt": "Create a conference event site for event management.\n\n**Design Style:** glassmorphism\n- Color palette: transparencies, blur effects\n- Key characteristic: glass-like elements\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** B2B companies\n- Tone: professional, results-driven\n\n**Required components:**\n- booking form\n- image gallery (masonry)\n- stats section\n- product cards (list view)\n\n\n**Specific requirement:** Parallax scrolling effects\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "conference event site",
+      "context": "event management",
+      "style": "glassmorphism",
+      "style_colors": "transparencies, blur effects",
+      "style_trait": "glass-like elements",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "B2B companies",
+      "audience_tone": "professional, results-driven",
+      "components": [
+        "booking form",
+        "image gallery",
+        "stats section",
+        "product cards"
+      ],
+      "requirement": "Parallax scrolling effects",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a travel blog for travel and tourism.\n\n**Design Style:** industrial\n- Color palette: concrete, metal, dark\n- Key characteristic: raw industrial feel\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** budget-conscious users\n- Tone: value-focused, friendly\n\n**Required components:**\n- stats section (progress bars)\n- animated buttons\n- testimonials section (grid layout)\n- cookie consent banner (bottom bar)\n- filters and sorting\n\n\n**Specific requirement:** Fade-in and slide-in entrance animations\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "travel blog",
+      "context": "travel and tourism",
+      "style": "industrial",
+      "style_colors": "concrete, metal, dark",
+      "style_trait": "raw industrial feel",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "budget-conscious users",
+      "audience_tone": "value-focused, friendly",
+      "components": [
+        "stats section",
+        "animated buttons",
+        "testimonials section",
+        "cookie consent banner",
+        "filters and sorting"
+      ],
+      "requirement": "Fade-in and slide-in entrance animations",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a online course landing page for digital education.\n\n**Design Style:** corporate professional\n- Color palette: blue, gray, white\n- Key characteristic: serious and trustworthy\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** nonprofits\n- Tone: inspiring, transparent\n\n**Required components:**\n- animated buttons (with icons)\n- newsletter signup\n- product reviews\n\n\n**Specific requirement:** Dark mode toggle functionality\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "online course landing page",
+      "context": "digital education",
+      "style": "corporate professional",
+      "style_colors": "blue, gray, white",
+      "style_trait": "serious and trustworthy",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "nonprofits",
+      "audience_tone": "inspiring, transparent",
+      "components": [
+        "animated buttons",
+        "newsletter signup",
+        "product reviews"
+      ],
+      "requirement": "Dark mode toggle functionality",
+      "difficulty": "beginner"
+    }
+  },
+  {
+    "prompt": "Create a photographer portfolio for visual portfolio.\n\n**Design Style:** corporate professional\n- Color palette: blue, gray, white\n- Key characteristic: serious and trustworthy\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** tech startups\n- Tone: innovative, dynamic\n\n**Required components:**\n- animated buttons (with hover effects)\n- product cards (list view)\n- cookie consent banner (bottom bar)\n- filters and sorting (dropdown menus)\n- pricing tables (comparison view)\n- contact form\n\n\n**Specific requirement:** Performance optimized (lazy loading, image optimization)\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "photographer portfolio",
+      "context": "visual portfolio",
+      "style": "corporate professional",
+      "style_colors": "blue, gray, white",
+      "style_trait": "serious and trustworthy",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "tech startups",
+      "audience_tone": "innovative, dynamic",
+      "components": [
+        "animated buttons",
+        "product cards",
+        "cookie consent banner",
+        "filters and sorting",
+        "pricing tables",
+        "contact form"
+      ],
+      "requirement": "Performance optimized (lazy loading, image optimization)",
+      "difficulty": "advanced"
+    }
+  },
+  {
+    "prompt": "Create a artist portfolio for visual artist.\n\n**Design Style:** futuristic tech\n- Color palette: neon, cyberpunk\n- Key characteristic: high-tech appearance\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** millennials and Gen Z\n- Tone: modern, authentic\n\n**Required components:**\n- blog post grid (masonry)\n- pricing tables (comparison view)\n- stats section\n- single post layout (classic)\n\n\n**Specific requirement:** Optimized for Core Web Vitals\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "artist portfolio",
+      "context": "visual artist",
+      "style": "futuristic tech",
+      "style_colors": "neon, cyberpunk",
+      "style_trait": "high-tech appearance",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "millennials and Gen Z",
+      "audience_tone": "modern, authentic",
+      "components": [
+        "blog post grid",
+        "pricing tables",
+        "stats section",
+        "single post layout"
+      ],
+      "requirement": "Optimized for Core Web Vitals",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a dating platform for dating service.\n\n**Design Style:** medical clean\n- Color palette: light blue, white\n- Key characteristic: hygienic and trustworthy\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** budget-conscious users\n- Tone: value-focused, friendly\n\n**Required components:**\n- video section (background video)\n- content sidebar (left sidebar)\n- hero section (split screen)\n\n\n**Specific requirement:** Accessible (WCAG 2.1 AA compliant)\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "dating platform",
+      "context": "dating service",
+      "style": "medical clean",
+      "style_colors": "light blue, white",
+      "style_trait": "hygienic and trustworthy",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "budget-conscious users",
+      "audience_tone": "value-focused, friendly",
+      "components": [
+        "video section",
+        "content sidebar",
+        "hero section"
+      ],
+      "requirement": "Accessible (WCAG 2.1 AA compliant)",
+      "difficulty": "beginner"
+    }
+  },
+  {
+    "prompt": "Create a digital products store for instant downloads.\n\n**Design Style:** playful and colorful\n- Color palette: pastel multicolor\n- Key characteristic: fun and approachable\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** small and medium businesses\n- Tone: accessible, reliable\n\n**Required components:**\n- comprehensive footer (multi-column)\n- blog post grid\n- FAQ accordion (categorized)\n\n\n**Specific requirement:** Smooth CSS transitions and animations\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "digital products store",
+      "context": "instant downloads",
+      "style": "playful and colorful",
+      "style_colors": "pastel multicolor",
+      "style_trait": "fun and approachable",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "small and medium businesses",
+      "audience_tone": "accessible, reliable",
+      "components": [
+        "comprehensive footer",
+        "blog post grid",
+        "FAQ accordion"
+      ],
+      "requirement": "Smooth CSS transitions and animations",
+      "difficulty": "beginner"
+    }
+  },
+  {
+    "prompt": "Create a gym fitness website for fitness center.\n\n**Design Style:** modern and vibrant\n- Color palette: bright gradients\n- Key characteristic: saturated colors\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** B2B companies\n- Tone: professional, results-driven\n\n**Required components:**\n- animated buttons (with hover effects)\n- product gallery (thumbnails)\n- search bar (with autocomplete)\n- booking form (multi-step)\n\n\n**Specific requirement:** Fade-in and slide-in entrance animations\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "gym fitness website",
+      "context": "fitness center",
+      "style": "modern and vibrant",
+      "style_colors": "bright gradients",
+      "style_trait": "saturated colors",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "B2B companies",
+      "audience_tone": "professional, results-driven",
+      "components": [
+        "animated buttons",
+        "product gallery",
+        "search bar",
+        "booking form"
+      ],
+      "requirement": "Fade-in and slide-in entrance animations",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a artist portfolio for visual artist.\n\n**Design Style:** food appetizing\n- Color palette: warm tones\n- Key characteristic: stimulates appetite\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** budget-conscious users\n- Tone: value-focused, friendly\n\n**Required components:**\n- product cards (grid layout)\n- features grid (alternating layout)\n- cookie consent banner (popup)\n- content sidebar\n\n\n**Specific requirement:** Performance optimized (lazy loading, image optimization)\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "artist portfolio",
+      "context": "visual artist",
+      "style": "food appetizing",
+      "style_colors": "warm tones",
+      "style_trait": "stimulates appetite",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "budget-conscious users",
+      "audience_tone": "value-focused, friendly",
+      "components": [
+        "product cards",
+        "features grid",
+        "cookie consent banner",
+        "content sidebar"
+      ],
+      "requirement": "Performance optimized (lazy loading, image optimization)",
+      "difficulty": "beginner"
+    }
+  },
+  {
+    "prompt": "Create a home decor shop for furniture and decor.\n\n**Design Style:** industrial\n- Color palette: concrete, metal, dark\n- Key characteristic: raw industrial feel\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** budget-conscious users\n- Tone: value-focused, friendly\n\n**Required components:**\n- search bar (advanced filters)\n- animated buttons\n- single post layout (classic)\n\n\n**Specific requirement:** Scroll-triggered animations\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "home decor shop",
+      "context": "furniture and decor",
+      "style": "industrial",
+      "style_colors": "concrete, metal, dark",
+      "style_trait": "raw industrial feel",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "budget-conscious users",
+      "audience_tone": "value-focused, friendly",
+      "components": [
+        "search bar",
+        "animated buttons",
+        "single post layout"
+      ],
+      "requirement": "Scroll-triggered animations",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a consulting firm website for professional services.\n\n**Design Style:** luxury premium\n- Color palette: black, gold, white\n- Key characteristic: sophisticated elegance\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** tech startups\n- Tone: innovative, dynamic\n\n**Required components:**\n- blog post grid\n- stats section (charts)\n- FAQ accordion (simple)\n\n\n**Specific requirement:** Cross-browser compatible (Chrome, Firefox, Safari, Edge)\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "consulting firm website",
+      "context": "professional services",
+      "style": "luxury premium",
+      "style_colors": "black, gold, white",
+      "style_trait": "sophisticated elegance",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "tech startups",
+      "audience_tone": "innovative, dynamic",
+      "components": [
+        "blog post grid",
+        "stats section",
+        "FAQ accordion"
+      ],
+      "requirement": "Cross-browser compatible (Chrome, Firefox, Safari, Edge)",
+      "difficulty": "advanced"
+    }
+  },
+  {
+    "prompt": "Create a real estate agency for property listings.\n\n**Design Style:** industrial\n- Color palette: concrete, metal, dark\n- Key characteristic: raw industrial feel\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** small and medium businesses\n- Tone: accessible, reliable\n\n**Required components:**\n- login registration\n- stats section\n- video section\n- team section (hover effects)\n- product gallery (thumbnails)\n\n\n**Specific requirement:** Must be fully responsive (mobile-first approach)\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "real estate agency",
+      "context": "property listings",
+      "style": "industrial",
+      "style_colors": "concrete, metal, dark",
+      "style_trait": "raw industrial feel",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "small and medium businesses",
+      "audience_tone": "accessible, reliable",
+      "components": [
+        "login registration",
+        "stats section",
+        "video section",
+        "team section",
+        "product gallery"
+      ],
+      "requirement": "Must be fully responsive (mobile-first approach)",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a music artist website for music industry.\n\n**Design Style:** minimalist and clean\n- Color palette: white, black, gray\n- Key characteristic: ample white space\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** millennials and Gen Z\n- Tone: modern, authentic\n\n**Required components:**\n- video section\n- responsive navbar (sidebar)\n- single post layout\n- booking form (with availability)\n- call-to-action section (sticky bar)\n\n\n**Specific requirement:** Accessible (WCAG 2.1 AA compliant)\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "music artist website",
+      "context": "music industry",
+      "style": "minimalist and clean",
+      "style_colors": "white, black, gray",
+      "style_trait": "ample white space",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "millennials and Gen Z",
+      "audience_tone": "modern, authentic",
+      "components": [
+        "video section",
+        "responsive navbar",
+        "single post layout",
+        "booking form",
+        "call-to-action section"
+      ],
+      "requirement": "Accessible (WCAG 2.1 AA compliant)",
+      "difficulty": "advanced"
+    }
+  },
+  {
+    "prompt": "Create a corporate website for B2B company.\n\n**Design Style:** medical clean\n- Color palette: light blue, white\n- Key characteristic: hygienic and trustworthy\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** tech startups\n- Tone: innovative, dynamic\n\n**Required components:**\n- content sidebar\n- FAQ accordion\n- language selector (dropdown)\n- responsive navbar (sidebar)\n- contact form\n- author bio section (detailed)\n\n\n**Specific requirement:** Fade-in and slide-in entrance animations\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "corporate website",
+      "context": "B2B company",
+      "style": "medical clean",
+      "style_colors": "light blue, white",
+      "style_trait": "hygienic and trustworthy",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "tech startups",
+      "audience_tone": "innovative, dynamic",
+      "components": [
+        "content sidebar",
+        "FAQ accordion",
+        "language selector",
+        "responsive navbar",
+        "contact form",
+        "author bio section"
+      ],
+      "requirement": "Fade-in and slide-in entrance animations",
+      "difficulty": "advanced"
+    }
+  },
+  {
+    "prompt": "Create a product marketplace for multi-vendor platform.\n\n**Design Style:** industrial\n- Color palette: concrete, metal, dark\n- Key characteristic: raw industrial feel\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** financial services\n- Tone: secure, professional\n\n**Required components:**\n- testimonials section\n- social media links (icons only)\n- comprehensive footer (minimal)\n- product gallery (360 view)\n\n\n**Specific requirement:** Accessible (WCAG 2.1 AA compliant)\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "product marketplace",
+      "context": "multi-vendor platform",
+      "style": "industrial",
+      "style_colors": "concrete, metal, dark",
+      "style_trait": "raw industrial feel",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "financial services",
+      "audience_tone": "secure, professional",
+      "components": [
+        "testimonials section",
+        "social media links",
+        "comprehensive footer",
+        "product gallery"
+      ],
+      "requirement": "Accessible (WCAG 2.1 AA compliant)",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a electronics store for tech products.\n\n**Design Style:** modern and vibrant\n- Color palette: bright gradients\n- Key characteristic: saturated colors\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** marketing agencies\n- Tone: creative, impactful\n\n**Required components:**\n- blog post grid (list view)\n- shopping cart (mini cart)\n- team section (circular photos)\n\n\n**Specific requirement:** Cross-browser compatible (Chrome, Firefox, Safari, Edge)\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "electronics store",
+      "context": "tech products",
+      "style": "modern and vibrant",
+      "style_colors": "bright gradients",
+      "style_trait": "saturated colors",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "marketing agencies",
+      "audience_tone": "creative, impactful",
+      "components": [
+        "blog post grid",
+        "shopping cart",
+        "team section"
+      ],
+      "requirement": "Cross-browser compatible (Chrome, Firefox, Safari, Edge)",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a product marketplace for multi-vendor platform.\n\n**Design Style:** scandinavian\n- Color palette: light wood, white, soft\n- Key characteristic: simple and functional\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** B2B companies\n- Tone: professional, results-driven\n\n**Required components:**\n- pricing tables\n- video section (modal popup)\n- contact form (with map integration)\n- product gallery (thumbnails)\n- product reviews (detailed reviews)\n\n\n**Specific requirement:** Intersection Observer for scroll effects\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "product marketplace",
+      "context": "multi-vendor platform",
+      "style": "scandinavian",
+      "style_colors": "light wood, white, soft",
+      "style_trait": "simple and functional",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "B2B companies",
+      "audience_tone": "professional, results-driven",
+      "components": [
+        "pricing tables",
+        "video section",
+        "contact form",
+        "product gallery",
+        "product reviews"
+      ],
+      "requirement": "Intersection Observer for scroll effects",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a mobile app landing page for iOS/Android application.\n\n**Design Style:** luxury premium\n- Color palette: black, gold, white\n- Key characteristic: sophisticated elegance\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** marketing agencies\n- Tone: creative, impactful\n\n**Required components:**\n- testimonials section (single featured)\n- author bio section (compact)\n- content sidebar\n\n\n**Specific requirement:** Fade-in and slide-in entrance animations\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "mobile app landing page",
+      "context": "iOS/Android application",
+      "style": "luxury premium",
+      "style_colors": "black, gold, white",
+      "style_trait": "sophisticated elegance",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "marketing agencies",
+      "audience_tone": "creative, impactful",
+      "components": [
+        "testimonials section",
+        "author bio section",
+        "content sidebar"
+      ],
+      "requirement": "Fade-in and slide-in entrance animations",
+      "difficulty": "advanced"
+    }
+  },
+  {
+    "prompt": "Create a religious organization for faith community.\n\n**Design Style:** industrial\n- Color palette: concrete, metal, dark\n- Key characteristic: raw industrial feel\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** international corporations\n- Tone: professional, serious\n\n**Required components:**\n- content sidebar (left sidebar)\n- related posts (carousel)\n- comprehensive footer (with newsletter signup)\n- stats section (charts)\n\n\n**Specific requirement:** SEO optimized with proper meta tags\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "religious organization",
+      "context": "faith community",
+      "style": "industrial",
+      "style_colors": "concrete, metal, dark",
+      "style_trait": "raw industrial feel",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "international corporations",
+      "audience_tone": "professional, serious",
+      "components": [
+        "content sidebar",
+        "related posts",
+        "comprehensive footer",
+        "stats section"
+      ],
+      "requirement": "SEO optimized with proper meta tags",
+      "difficulty": "advanced"
+    }
+  },
+  {
+    "prompt": "Create a home decor shop for furniture and decor.\n\n**Design Style:** neumorphism\n- Color palette: soft tones\n- Key characteristic: soft 3D extrusions\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** tech startups\n- Tone: innovative, dynamic\n\n**Required components:**\n- language selector (text only)\n- related posts (horizontal list)\n- team section\n- product cards (list view)\n\n\n**Specific requirement:** Parallax scrolling effects\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "home decor shop",
+      "context": "furniture and decor",
+      "style": "neumorphism",
+      "style_colors": "soft tones",
+      "style_trait": "soft 3D extrusions",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "tech startups",
+      "audience_tone": "innovative, dynamic",
+      "components": [
+        "language selector",
+        "related posts",
+        "team section",
+        "product cards"
+      ],
+      "requirement": "Parallax scrolling effects",
+      "difficulty": "beginner"
+    }
+  },
+  {
+    "prompt": "Create a tech startup website for emerging company.\n\n**Design Style:** playful and colorful\n- Color palette: pastel multicolor\n- Key characteristic: fun and approachable\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** nonprofits\n- Tone: inspiring, transparent\n\n**Required components:**\n- pricing tables (3 tiers)\n- author bio section (detailed)\n- blog post grid (card layout)\n- video section (embedded player)\n- clients logos (grid)\n- social media links (icons only)\n\n\n**Specific requirement:** Accessible (WCAG 2.1 AA compliant)\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "tech startup website",
+      "context": "emerging company",
+      "style": "playful and colorful",
+      "style_colors": "pastel multicolor",
+      "style_trait": "fun and approachable",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "nonprofits",
+      "audience_tone": "inspiring, transparent",
+      "components": [
+        "pricing tables",
+        "author bio section",
+        "blog post grid",
+        "video section",
+        "clients logos",
+        "social media links"
+      ],
+      "requirement": "Accessible (WCAG 2.1 AA compliant)",
+      "difficulty": "beginner"
+    }
+  },
+  {
+    "prompt": "Create a saaS dashboard landing for software platform.\n\n**Design Style:** neumorphism\n- Color palette: soft tones\n- Key characteristic: soft 3D extrusions\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** tech startups\n- Tone: innovative, dynamic\n\n**Required components:**\n- social media links (animated)\n- FAQ accordion (categorized)\n- pricing tables (comparison view)\n- testimonials section (carousel)\n- filters and sorting\n\n\n**Specific requirement:** Cross-browser compatible (Chrome, Firefox, Safari, Edge)\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "saaS dashboard landing",
+      "context": "software platform",
+      "style": "neumorphism",
+      "style_colors": "soft tones",
+      "style_trait": "soft 3D extrusions",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "tech startups",
+      "audience_tone": "innovative, dynamic",
+      "components": [
+        "social media links",
+        "FAQ accordion",
+        "pricing tables",
+        "testimonials section",
+        "filters and sorting"
+      ],
+      "requirement": "Cross-browser compatible (Chrome, Firefox, Safari, Edge)",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a sports team website for sports organization.\n\n**Design Style:** corporate professional\n- Color palette: blue, gray, white\n- Key characteristic: serious and trustworthy\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** nonprofits\n- Tone: inspiring, transparent\n\n**Required components:**\n- FAQ accordion (with search)\n- contact form\n- video section (embedded player)\n- features grid\n- team section (hover effects)\n\n\n**Specific requirement:** Fade-in and slide-in entrance animations\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "sports team website",
+      "context": "sports organization",
+      "style": "corporate professional",
+      "style_colors": "blue, gray, white",
+      "style_trait": "serious and trustworthy",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "nonprofits",
+      "audience_tone": "inspiring, transparent",
+      "components": [
+        "FAQ accordion",
+        "contact form",
+        "video section",
+        "features grid",
+        "team section"
+      ],
+      "requirement": "Fade-in and slide-in entrance animations",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a consulting firm website for professional services.\n\n**Design Style:** retro vintage\n- Color palette: sepia, desaturated\n- Key characteristic: nostalgic aesthetic\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** financial services\n- Tone: secure, professional\n\n**Required components:**\n- FAQ accordion\n- filters and sorting (dropdown menus)\n- pricing tables (monthly/yearly toggle)\n- clients logos\n- stats section (counters)\n\n\n**Specific requirement:** Conversion optimized (strategic CTAs)\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "consulting firm website",
+      "context": "professional services",
+      "style": "retro vintage",
+      "style_colors": "sepia, desaturated",
+      "style_trait": "nostalgic aesthetic",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "financial services",
+      "audience_tone": "secure, professional",
+      "components": [
+        "FAQ accordion",
+        "filters and sorting",
+        "pricing tables",
+        "clients logos",
+        "stats section"
+      ],
+      "requirement": "Conversion optimized (strategic CTAs)",
+      "difficulty": "beginner"
+    }
+  },
+  {
+    "prompt": "Create a sports team website for sports organization.\n\n**Design Style:** retro vintage\n- Color palette: sepia, desaturated\n- Key characteristic: nostalgic aesthetic\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** luxury consumers\n- Tone: exclusive, sophisticated\n\n**Required components:**\n- hero section (with animation)\n- booking form (with availability)\n- animated buttons (with hover effects)\n- product reviews\n- shopping cart\n- stats section (charts)\n\n\n**Specific requirement:** Dark mode toggle functionality\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "sports team website",
+      "context": "sports organization",
+      "style": "retro vintage",
+      "style_colors": "sepia, desaturated",
+      "style_trait": "nostalgic aesthetic",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "luxury consumers",
+      "audience_tone": "exclusive, sophisticated",
+      "components": [
+        "hero section",
+        "booking form",
+        "animated buttons",
+        "product reviews",
+        "shopping cart",
+        "stats section"
+      ],
+      "requirement": "Dark mode toggle functionality",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a subscription box site for monthly subscription.\n\n**Design Style:** eco-friendly\n- Color palette: greens, earth tones\n- Key characteristic: natural and sustainable\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** B2B companies\n- Tone: professional, results-driven\n\n**Required components:**\n- single post layout (magazine style)\n- author bio section\n- FAQ accordion (simple)\n- content sidebar\n- image gallery\n\n\n**Specific requirement:** Optimized for Core Web Vitals\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "subscription box site",
+      "context": "monthly subscription",
+      "style": "eco-friendly",
+      "style_colors": "greens, earth tones",
+      "style_trait": "natural and sustainable",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "B2B companies",
+      "audience_tone": "professional, results-driven",
+      "components": [
+        "single post layout",
+        "author bio section",
+        "FAQ accordion",
+        "content sidebar",
+        "image gallery"
+      ],
+      "requirement": "Optimized for Core Web Vitals",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a gaming platform for gaming community.\n\n**Design Style:** food appetizing\n- Color palette: warm tones\n- Key characteristic: stimulates appetite\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** budget-conscious users\n- Tone: value-focused, friendly\n\n**Required components:**\n- product reviews (detailed reviews)\n- newsletter signup (inline)\n- clients logos (infinite marquee)\n- language selector (dropdown)\n- social media links\n\n\n**Specific requirement:** Accessible (WCAG 2.1 AA compliant)\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "gaming platform",
+      "context": "gaming community",
+      "style": "food appetizing",
+      "style_colors": "warm tones",
+      "style_trait": "stimulates appetite",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "budget-conscious users",
+      "audience_tone": "value-focused, friendly",
+      "components": [
+        "product reviews",
+        "newsletter signup",
+        "clients logos",
+        "language selector",
+        "social media links"
+      ],
+      "requirement": "Accessible (WCAG 2.1 AA compliant)",
+      "difficulty": "intermediate"
+    }
+  },
+  {
+    "prompt": "Create a digital agency website for creative services.\n\n**Design Style:** modern and vibrant\n- Color palette: bright gradients\n- Key characteristic: saturated colors\n\n**Framework to use:** HTML5 + CSS3 pure (no frameworks)\n\n**Target audience:** nonprofits\n- Tone: inspiring, transparent\n\n**Required components:**\n- product gallery\n- shopping cart\n- responsive navbar (mega menu)\n- video section (modal popup)\n- features grid\n- login registration (social login)\n\n\n**Specific requirement:** Dark mode toggle functionality\n\nProvide complete, production-ready code. Include all necessary HTML, CSS, and JavaScript.\nThe design must be professional and ready for deployment.",
+    "metadata": {
+      "category": "digital agency website",
+      "context": "creative services",
+      "style": "modern and vibrant",
+      "style_colors": "bright gradients",
+      "style_trait": "saturated colors",
+      "framework": "HTML5 + CSS3 pure (no frameworks)",
+      "audience": "nonprofits",
+      "audience_tone": "inspiring, transparent",
+      "components": [
+        "product gallery",
+        "shopping cart",
+        "responsive navbar",
+        "video section",
+        "features grid",
+        "login registration"
+      ],
+      "requirement": "Dark mode toggle functionality",
+      "difficulty": "advanced"
+    }
+  }
+]
